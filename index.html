@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Defend a reactor planet by rotating shields and timing counter shots." />
+    <title>Orbit Defense</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Hunter Ho Game Demo</p>
+          <h1>Orbit Defense</h1>
+          <p>Defend a reactor planet by rotating shields and timing counter shots.</p>
+          <div class="hero-actions">
+            <button id="startBtn" type="button">Start Game</button>
+            <button id="resetBtn" type="button" class="ghost">Reset</button>
+          </div>
+        </div>
+        <div class="score-panel" aria-live="polite">
+          <span>Score <strong id="score">0</strong></span>
+          <span>Status <strong id="status">Ready</strong></span>
+          <span>Best <strong id="best">0</strong></span>
+        </div>
+      </section>
+      <section class="game-stage">
+        <canvas id="game" width="1120" height="680" aria-label="Orbit Defense playable canvas"></canvas>
+        <div class="instructions" id="instructions"></div>
+      </section>
+      <section class="proof">
+        <article>
+          <h2>What This Demo Shows</h2>
+          <p id="story"></p>
+        </article>
+        <article>
+          <h2>Controls</h2>
+          <p id="controls"></p>
+        </article>
+        <article>
+          <h2>Client Use</h2>
+          <p>Fast-loading browser game, responsive presentation, polished HUD, and deployable static architecture for freelance project pitches.</p>
+        </article>
+      </section>
+    </main>
+    <script>
+      window.GAME_CONFIG = {
+  "title": "Orbit Defense",
+  "subtitle": "Defend a reactor planet by rotating shields and timing counter shots."
+};
+    </script>
+    <script src="./game.js" defer></script>
+  </body>
+</html>
